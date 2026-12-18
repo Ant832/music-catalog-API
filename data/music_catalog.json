@@ -1,0 +1,4351 @@
+{
+  "artists": [
+    {
+      "id": 1,
+      "name": "Electric Orchard",
+      "genre": "Indie Rock",
+      "albums": [
+        {
+          "id": 1,
+          "title": "Afterglow",
+          "release_year": 2006,
+          "songs": [
+            {
+              "id": 1,
+              "title": "Chasing Heart",
+              "track_number": 1,
+              "duration_seconds": 162
+            },
+            {
+              "id": 2,
+              "title": "Under Falling Satellites",
+              "track_number": 2,
+              "duration_seconds": 326
+            },
+            {
+              "id": 3,
+              "title": "Midnight Highway",
+              "track_number": 3,
+              "duration_seconds": 221
+            },
+            {
+              "id": 4,
+              "title": "Chasing Satellites",
+              "track_number": 4,
+              "duration_seconds": 123
+            },
+            {
+              "id": 5,
+              "title": "Under Broken Dreams",
+              "track_number": 5,
+              "duration_seconds": 389
+            },
+            {
+              "id": 6,
+              "title": "No More Mirrors",
+              "track_number": 6,
+              "duration_seconds": 411
+            },
+            {
+              "id": 7,
+              "title": "Waves in the Dark",
+              "track_number": 7,
+              "duration_seconds": 113
+            },
+            {
+              "id": 8,
+              "title": "The Summer Are Lonely",
+              "track_number": 8,
+              "duration_seconds": 284
+            },
+            {
+              "id": 9,
+              "title": "Skyline in the Dark",
+              "track_number": 9,
+              "duration_seconds": 282
+            },
+            {
+              "id": 10,
+              "title": "Falling Summer",
+              "track_number": 10,
+              "duration_seconds": 159
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Static Orchard",
+      "genre": "Alt Pop",
+      "albums": [
+        {
+          "id": 2,
+          "title": "Overgrown",
+          "release_year": 2001,
+          "songs": [
+            {
+              "id": 11,
+              "title": "Restless Letters",
+              "track_number": 1,
+              "duration_seconds": 295
+            },
+            {
+              "id": 12,
+              "title": "Chasing Highway",
+              "track_number": 2,
+              "duration_seconds": 133
+            },
+            {
+              "id": 13,
+              "title": "Chasing Letters",
+              "track_number": 3,
+              "duration_seconds": 150
+            },
+            {
+              "id": 14,
+              "title": "No More Mirrors",
+              "track_number": 4,
+              "duration_seconds": 296
+            },
+            {
+              "id": 15,
+              "title": "The Ghosts Are Burning",
+              "track_number": 5,
+              "duration_seconds": 217
+            },
+            {
+              "id": 16,
+              "title": "Streets in the Dark",
+              "track_number": 6,
+              "duration_seconds": 146
+            },
+            {
+              "id": 17,
+              "title": "The Dreams Are Restless",
+              "track_number": 7,
+              "duration_seconds": 235
+            },
+            {
+              "id": 18,
+              "title": "The Summer Are Fading",
+              "track_number": 8,
+              "duration_seconds": 248
+            },
+            {
+              "id": 19,
+              "title": "Under Broken Roads",
+              "track_number": 9,
+              "duration_seconds": 276
+            },
+            {
+              "id": 20,
+              "title": "Broken Waves",
+              "track_number": 10,
+              "duration_seconds": 126
+            },
+            {
+              "id": 21,
+              "title": "Hold On to the Letters",
+              "track_number": 11,
+              "duration_seconds": 143
+            },
+            {
+              "id": 22,
+              "title": "Chasing Satellites",
+              "track_number": 12,
+              "duration_seconds": 271
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Understory",
+          "release_year": 2009,
+          "songs": [
+            {
+              "id": 23,
+              "title": "Golden Like Letters",
+              "track_number": 1,
+              "duration_seconds": 181
+            },
+            {
+              "id": 24,
+              "title": "Chasing Fire",
+              "track_number": 2,
+              "duration_seconds": 385
+            },
+            {
+              "id": 25,
+              "title": "Satellites in the Dark",
+              "track_number": 3,
+              "duration_seconds": 329
+            },
+            {
+              "id": 26,
+              "title": "No More Skyline",
+              "track_number": 4,
+              "duration_seconds": 180
+            },
+            {
+              "id": 27,
+              "title": "Under Fading Highway",
+              "track_number": 5,
+              "duration_seconds": 134
+            },
+            {
+              "id": 28,
+              "title": "Golden Roads",
+              "track_number": 6,
+              "duration_seconds": 191
+            },
+            {
+              "id": 29,
+              "title": "No More Highway",
+              "track_number": 7,
+              "duration_seconds": 307
+            },
+            {
+              "id": 30,
+              "title": "No More Mirrors",
+              "track_number": 8,
+              "duration_seconds": 380
+            },
+            {
+              "id": 31,
+              "title": "Waves in the Dark",
+              "track_number": 9,
+              "duration_seconds": 115
+            },
+            {
+              "id": 32,
+              "title": "Bright Streets",
+              "track_number": 10,
+              "duration_seconds": 384
+            },
+            {
+              "id": 33,
+              "title": "Roads in the Dark",
+              "track_number": 11,
+              "duration_seconds": 284
+            },
+            {
+              "id": 34,
+              "title": "Quiet Summer",
+              "track_number": 12,
+              "duration_seconds": 190
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "title": "Afterglow",
+          "release_year": 1999,
+          "songs": [
+            {
+              "id": 35,
+              "title": "Under Wandering Heart",
+              "track_number": 1,
+              "duration_seconds": 369
+            },
+            {
+              "id": 36,
+              "title": "Electric Roads",
+              "track_number": 2,
+              "duration_seconds": 262
+            },
+            {
+              "id": 37,
+              "title": "Under Hollow Skyline",
+              "track_number": 3,
+              "duration_seconds": 188
+            },
+            {
+              "id": 38,
+              "title": "Hold On to the Heart",
+              "track_number": 4,
+              "duration_seconds": 386
+            },
+            {
+              "id": 39,
+              "title": "Under Gentle Rain",
+              "track_number": 5,
+              "duration_seconds": 416
+            },
+            {
+              "id": 40,
+              "title": "Hold On to the Rain",
+              "track_number": 6,
+              "duration_seconds": 167
+            },
+            {
+              "id": 41,
+              "title": "Hold On to the Waves",
+              "track_number": 7,
+              "duration_seconds": 267
+            },
+            {
+              "id": 42,
+              "title": "Chasing Skyline",
+              "track_number": 8,
+              "duration_seconds": 400
+            },
+            {
+              "id": 43,
+              "title": "Falling Dreams",
+              "track_number": 9,
+              "duration_seconds": 358
+            },
+            {
+              "id": 44,
+              "title": "Wandering Fire",
+              "track_number": 10,
+              "duration_seconds": 174
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Paper Foxes",
+      "genre": "Synthpop",
+      "albums": [
+        {
+          "id": 5,
+          "title": "Daylight Savings",
+          "release_year": 2013,
+          "songs": [
+            {
+              "id": 45,
+              "title": "No More Roads",
+              "track_number": 1,
+              "duration_seconds": 301
+            },
+            {
+              "id": 46,
+              "title": "Gentle Like Fire",
+              "track_number": 2,
+              "duration_seconds": 341
+            },
+            {
+              "id": 47,
+              "title": "Broken Skyline",
+              "track_number": 3,
+              "duration_seconds": 142
+            },
+            {
+              "id": 48,
+              "title": "Hold On to the Satellites",
+              "track_number": 4,
+              "duration_seconds": 393
+            },
+            {
+              "id": 49,
+              "title": "Chasing Skyline",
+              "track_number": 5,
+              "duration_seconds": 113
+            },
+            {
+              "id": 50,
+              "title": "Lonely Roads",
+              "track_number": 6,
+              "duration_seconds": 140
+            },
+            {
+              "id": 51,
+              "title": "Chasing Streets",
+              "track_number": 7,
+              "duration_seconds": 126
+            },
+            {
+              "id": 52,
+              "title": "Hold On to the Fire",
+              "track_number": 8,
+              "duration_seconds": 231
+            },
+            {
+              "id": 53,
+              "title": "Mirrors in the Dark",
+              "track_number": 9,
+              "duration_seconds": 219
+            },
+            {
+              "id": 54,
+              "title": "Under Golden Dreams",
+              "track_number": 10,
+              "duration_seconds": 402
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "title": "Understory",
+          "release_year": 1998,
+          "songs": [
+            {
+              "id": 55,
+              "title": "Wandering Like Summer",
+              "track_number": 1,
+              "duration_seconds": 207
+            },
+            {
+              "id": 56,
+              "title": "Falling Roads",
+              "track_number": 2,
+              "duration_seconds": 330
+            },
+            {
+              "id": 57,
+              "title": "Hold On to the Summer",
+              "track_number": 3,
+              "duration_seconds": 349
+            },
+            {
+              "id": 58,
+              "title": "Bright Roads",
+              "track_number": 4,
+              "duration_seconds": 160
+            },
+            {
+              "id": 59,
+              "title": "Distant Dreams",
+              "track_number": 5,
+              "duration_seconds": 283
+            },
+            {
+              "id": 60,
+              "title": "Broken Skyline",
+              "track_number": 6,
+              "duration_seconds": 207
+            },
+            {
+              "id": 61,
+              "title": "Under Fading Heart",
+              "track_number": 7,
+              "duration_seconds": 326
+            },
+            {
+              "id": 62,
+              "title": "The Mirrors Are Quiet",
+              "track_number": 8,
+              "duration_seconds": 237
+            },
+            {
+              "id": 63,
+              "title": "Fading Shadows",
+              "track_number": 9,
+              "duration_seconds": 391
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Hollow Tide",
+      "genre": "Jazz",
+      "albums": [
+        {
+          "id": 7,
+          "title": "Low Tide",
+          "release_year": 2016,
+          "songs": [
+            {
+              "id": 64,
+              "title": "Fading Like Skyline",
+              "track_number": 1,
+              "duration_seconds": 315
+            },
+            {
+              "id": 65,
+              "title": "Golden Summer",
+              "track_number": 2,
+              "duration_seconds": 111
+            },
+            {
+              "id": 66,
+              "title": "No More Streets",
+              "track_number": 3,
+              "duration_seconds": 342
+            },
+            {
+              "id": 67,
+              "title": "Dreams in the Dark",
+              "track_number": 4,
+              "duration_seconds": 394
+            },
+            {
+              "id": 68,
+              "title": "Golden Like Skyline",
+              "track_number": 5,
+              "duration_seconds": 261
+            },
+            {
+              "id": 69,
+              "title": "Chasing Satellites",
+              "track_number": 6,
+              "duration_seconds": 387
+            },
+            {
+              "id": 70,
+              "title": "Lonely Ghosts",
+              "track_number": 7,
+              "duration_seconds": 139
+            },
+            {
+              "id": 71,
+              "title": "Hollow Mirrors",
+              "track_number": 8,
+              "duration_seconds": 367
+            },
+            {
+              "id": 72,
+              "title": "Under Golden Rain",
+              "track_number": 9,
+              "duration_seconds": 370
+            },
+            {
+              "id": 73,
+              "title": "Electric Heart",
+              "track_number": 10,
+              "duration_seconds": 145
+            },
+            {
+              "id": 74,
+              "title": "Bright Waves",
+              "track_number": 11,
+              "duration_seconds": 230
+            },
+            {
+              "id": 75,
+              "title": "Hollow Highway",
+              "track_number": 12,
+              "duration_seconds": 324
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "title": "Fever Dream",
+          "release_year": 1998,
+          "songs": [
+            {
+              "id": 76,
+              "title": "Roads in the Dark",
+              "track_number": 1,
+              "duration_seconds": 270
+            },
+            {
+              "id": 77,
+              "title": "Chasing Summer",
+              "track_number": 2,
+              "duration_seconds": 177
+            },
+            {
+              "id": 78,
+              "title": "Ghosts in the Dark",
+              "track_number": 3,
+              "duration_seconds": 147
+            },
+            {
+              "id": 79,
+              "title": "Fading Satellites",
+              "track_number": 4,
+              "duration_seconds": 398
+            },
+            {
+              "id": 80,
+              "title": "Falling Fire",
+              "track_number": 5,
+              "duration_seconds": 219
+            },
+            {
+              "id": 81,
+              "title": "Under Quiet Heart",
+              "track_number": 6,
+              "duration_seconds": 288
+            },
+            {
+              "id": 82,
+              "title": "Gentle Skyline",
+              "track_number": 7,
+              "duration_seconds": 299
+            },
+            {
+              "id": 83,
+              "title": "Mirrors in the Dark",
+              "track_number": 8,
+              "duration_seconds": 388
+            },
+            {
+              "id": 84,
+              "title": "Shadows in the Dark",
+              "track_number": 9,
+              "duration_seconds": 380
+            },
+            {
+              "id": 85,
+              "title": "Bright Waves",
+              "track_number": 10,
+              "duration_seconds": 393
+            },
+            {
+              "id": 86,
+              "title": "Gentle Heart",
+              "track_number": 11,
+              "duration_seconds": 245
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Crimson Compass",
+      "genre": "Folk",
+      "albums": [
+        {
+          "id": 9,
+          "title": "Daylight Savings",
+          "release_year": 2016,
+          "songs": [
+            {
+              "id": 87,
+              "title": "Chasing Roads",
+              "track_number": 1,
+              "duration_seconds": 245
+            },
+            {
+              "id": 88,
+              "title": "Under Fading Letters",
+              "track_number": 2,
+              "duration_seconds": 136
+            },
+            {
+              "id": 89,
+              "title": "Bright Summer",
+              "track_number": 3,
+              "duration_seconds": 251
+            },
+            {
+              "id": 90,
+              "title": "Midnight Ghosts",
+              "track_number": 4,
+              "duration_seconds": 176
+            },
+            {
+              "id": 91,
+              "title": "Dreams in the Dark",
+              "track_number": 5,
+              "duration_seconds": 336
+            },
+            {
+              "id": 92,
+              "title": "Under Lonely Summer",
+              "track_number": 6,
+              "duration_seconds": 397
+            },
+            {
+              "id": 93,
+              "title": "Falling Highway",
+              "track_number": 7,
+              "duration_seconds": 186
+            },
+            {
+              "id": 94,
+              "title": "Under Midnight Waves",
+              "track_number": 8,
+              "duration_seconds": 299
+            },
+            {
+              "id": 95,
+              "title": "Under Golden Summer",
+              "track_number": 9,
+              "duration_seconds": 175
+            },
+            {
+              "id": 96,
+              "title": "Quiet Ghosts",
+              "track_number": 10,
+              "duration_seconds": 130
+            },
+            {
+              "id": 97,
+              "title": "Hold On to the Roads",
+              "track_number": 11,
+              "duration_seconds": 237
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "title": "Overgrown",
+          "release_year": 2025,
+          "songs": [
+            {
+              "id": 98,
+              "title": "Under Gentle Waves",
+              "track_number": 1,
+              "duration_seconds": 318
+            },
+            {
+              "id": 99,
+              "title": "The Streets Are Gentle",
+              "track_number": 2,
+              "duration_seconds": 231
+            },
+            {
+              "id": 100,
+              "title": "The Shadows Are Wandering",
+              "track_number": 3,
+              "duration_seconds": 200
+            },
+            {
+              "id": 101,
+              "title": "No More Heart",
+              "track_number": 4,
+              "duration_seconds": 280
+            },
+            {
+              "id": 102,
+              "title": "No More Roads",
+              "track_number": 5,
+              "duration_seconds": 237
+            },
+            {
+              "id": 103,
+              "title": "Shadows in the Dark",
+              "track_number": 6,
+              "duration_seconds": 165
+            },
+            {
+              "id": 104,
+              "title": "No More Rain",
+              "track_number": 7,
+              "duration_seconds": 350
+            },
+            {
+              "id": 105,
+              "title": "Chasing Waves",
+              "track_number": 8,
+              "duration_seconds": 345
+            },
+            {
+              "id": 106,
+              "title": "Hold On to the Waves",
+              "track_number": 9,
+              "duration_seconds": 226
+            },
+            {
+              "id": 107,
+              "title": "Chasing Roads",
+              "track_number": 10,
+              "duration_seconds": 208
+            },
+            {
+              "id": 108,
+              "title": "No More Letters",
+              "track_number": 11,
+              "duration_seconds": 145
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "title": "Glass Houses",
+          "release_year": 2005,
+          "songs": [
+            {
+              "id": 109,
+              "title": "Under Distant Roads",
+              "track_number": 1,
+              "duration_seconds": 384
+            },
+            {
+              "id": 110,
+              "title": "Hold On to the Highway",
+              "track_number": 2,
+              "duration_seconds": 243
+            },
+            {
+              "id": 111,
+              "title": "The Letters Are Hollow",
+              "track_number": 3,
+              "duration_seconds": 129
+            },
+            {
+              "id": 112,
+              "title": "Hollow Summer",
+              "track_number": 4,
+              "duration_seconds": 286
+            },
+            {
+              "id": 113,
+              "title": "Hold On to the Satellites",
+              "track_number": 5,
+              "duration_seconds": 371
+            },
+            {
+              "id": 114,
+              "title": "Distant Streets",
+              "track_number": 6,
+              "duration_seconds": 405
+            },
+            {
+              "id": 115,
+              "title": "Chasing Rain",
+              "track_number": 7,
+              "duration_seconds": 333
+            },
+            {
+              "id": 116,
+              "title": "Restless Streets",
+              "track_number": 8,
+              "duration_seconds": 385
+            },
+            {
+              "id": 117,
+              "title": "Chasing Summer",
+              "track_number": 9,
+              "duration_seconds": 145
+            },
+            {
+              "id": 118,
+              "title": "Hold On to the Ghosts",
+              "track_number": 10,
+              "duration_seconds": 173
+            },
+            {
+              "id": 119,
+              "title": "Letters in the Dark",
+              "track_number": 11,
+              "duration_seconds": 319
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Lunar Signal",
+      "genre": "Jazz",
+      "albums": [
+        {
+          "id": 12,
+          "title": "Late Bloom",
+          "release_year": 2010,
+          "songs": [
+            {
+              "id": 120,
+              "title": "The Satellites Are Hollow",
+              "track_number": 1,
+              "duration_seconds": 264
+            },
+            {
+              "id": 121,
+              "title": "No More Waves",
+              "track_number": 2,
+              "duration_seconds": 110
+            },
+            {
+              "id": 122,
+              "title": "Skyline in the Dark",
+              "track_number": 3,
+              "duration_seconds": 330
+            },
+            {
+              "id": 123,
+              "title": "Hold On to the Mirrors",
+              "track_number": 4,
+              "duration_seconds": 336
+            },
+            {
+              "id": 124,
+              "title": "Chasing Mirrors",
+              "track_number": 5,
+              "duration_seconds": 196
+            },
+            {
+              "id": 125,
+              "title": "Quiet Fire",
+              "track_number": 6,
+              "duration_seconds": 281
+            },
+            {
+              "id": 126,
+              "title": "Electric Shadows",
+              "track_number": 7,
+              "duration_seconds": 230
+            },
+            {
+              "id": 127,
+              "title": "Shadows in the Dark",
+              "track_number": 8,
+              "duration_seconds": 211
+            },
+            {
+              "id": 128,
+              "title": "The Rain Are Midnight",
+              "track_number": 9,
+              "duration_seconds": 235
+            },
+            {
+              "id": 129,
+              "title": "Hollow Like Waves",
+              "track_number": 10,
+              "duration_seconds": 147
+            },
+            {
+              "id": 130,
+              "title": "Distant Like Streets",
+              "track_number": 11,
+              "duration_seconds": 404
+            },
+            {
+              "id": 131,
+              "title": "Chasing Dreams",
+              "track_number": 12,
+              "duration_seconds": 306
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "title": "Soft Static",
+          "release_year": 2009,
+          "songs": [
+            {
+              "id": 132,
+              "title": "The Dreams Are Bright",
+              "track_number": 1,
+              "duration_seconds": 112
+            },
+            {
+              "id": 133,
+              "title": "Wandering Summer",
+              "track_number": 2,
+              "duration_seconds": 222
+            },
+            {
+              "id": 134,
+              "title": "The Dreams Are Wandering",
+              "track_number": 3,
+              "duration_seconds": 375
+            },
+            {
+              "id": 135,
+              "title": "Midnight Like Fire",
+              "track_number": 4,
+              "duration_seconds": 237
+            },
+            {
+              "id": 136,
+              "title": "Fading Heart",
+              "track_number": 5,
+              "duration_seconds": 347
+            },
+            {
+              "id": 137,
+              "title": "Under Restless Satellites",
+              "track_number": 6,
+              "duration_seconds": 272
+            },
+            {
+              "id": 138,
+              "title": "Hollow Like Waves",
+              "track_number": 7,
+              "duration_seconds": 368
+            },
+            {
+              "id": 139,
+              "title": "No More Streets",
+              "track_number": 8,
+              "duration_seconds": 390
+            },
+            {
+              "id": 140,
+              "title": "Gentle Like Heart",
+              "track_number": 9,
+              "duration_seconds": 353
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Lunar Kites",
+      "genre": "R&B",
+      "albums": [
+        {
+          "id": 14,
+          "title": "Understory",
+          "release_year": 2007,
+          "songs": [
+            {
+              "id": 141,
+              "title": "Highway in the Dark",
+              "track_number": 1,
+              "duration_seconds": 256
+            },
+            {
+              "id": 142,
+              "title": "Chasing Ghosts",
+              "track_number": 2,
+              "duration_seconds": 273
+            },
+            {
+              "id": 143,
+              "title": "Under Falling Heart",
+              "track_number": 3,
+              "duration_seconds": 187
+            },
+            {
+              "id": 144,
+              "title": "Chasing Dreams",
+              "track_number": 4,
+              "duration_seconds": 188
+            },
+            {
+              "id": 145,
+              "title": "Chasing Summer",
+              "track_number": 5,
+              "duration_seconds": 318
+            },
+            {
+              "id": 146,
+              "title": "Hold On to the Mirrors",
+              "track_number": 6,
+              "duration_seconds": 322
+            },
+            {
+              "id": 147,
+              "title": "Broken Waves",
+              "track_number": 7,
+              "duration_seconds": 325
+            },
+            {
+              "id": 148,
+              "title": "No More Shadows",
+              "track_number": 8,
+              "duration_seconds": 409
+            },
+            {
+              "id": 149,
+              "title": "Electric Streets",
+              "track_number": 9,
+              "duration_seconds": 404
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "title": "Afterglow",
+          "release_year": 2003,
+          "songs": [
+            {
+              "id": 150,
+              "title": "Summer in the Dark",
+              "track_number": 1,
+              "duration_seconds": 324
+            },
+            {
+              "id": 151,
+              "title": "Under Lonely Dreams",
+              "track_number": 2,
+              "duration_seconds": 389
+            },
+            {
+              "id": 152,
+              "title": "Chasing Skyline",
+              "track_number": 3,
+              "duration_seconds": 249
+            },
+            {
+              "id": 153,
+              "title": "No More Rain",
+              "track_number": 4,
+              "duration_seconds": 309
+            },
+            {
+              "id": 154,
+              "title": "Hold On to the Roads",
+              "track_number": 5,
+              "duration_seconds": 317
+            },
+            {
+              "id": 155,
+              "title": "The Mirrors Are Electric",
+              "track_number": 6,
+              "duration_seconds": 175
+            },
+            {
+              "id": 156,
+              "title": "Under Midnight Streets",
+              "track_number": 7,
+              "duration_seconds": 311
+            },
+            {
+              "id": 157,
+              "title": "Falling Roads",
+              "track_number": 8,
+              "duration_seconds": 329
+            },
+            {
+              "id": 158,
+              "title": "The Letters Are Midnight",
+              "track_number": 9,
+              "duration_seconds": 304
+            },
+            {
+              "id": 159,
+              "title": "Hold On to the Mirrors",
+              "track_number": 10,
+              "duration_seconds": 277
+            },
+            {
+              "id": 160,
+              "title": "Hold On to the Streets",
+              "track_number": 11,
+              "duration_seconds": 304
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "title": "Late Bloom",
+          "release_year": 2007,
+          "songs": [
+            {
+              "id": 161,
+              "title": "Fading Rain",
+              "track_number": 1,
+              "duration_seconds": 386
+            },
+            {
+              "id": 162,
+              "title": "Burning Skyline",
+              "track_number": 2,
+              "duration_seconds": 145
+            },
+            {
+              "id": 163,
+              "title": "Wandering Rain",
+              "track_number": 3,
+              "duration_seconds": 236
+            },
+            {
+              "id": 164,
+              "title": "Chasing Rain",
+              "track_number": 4,
+              "duration_seconds": 188
+            },
+            {
+              "id": 165,
+              "title": "Chasing Mirrors",
+              "track_number": 5,
+              "duration_seconds": 168
+            },
+            {
+              "id": 166,
+              "title": "Chasing Dreams",
+              "track_number": 6,
+              "duration_seconds": 241
+            },
+            {
+              "id": 167,
+              "title": "Hold On to the Satellites",
+              "track_number": 7,
+              "duration_seconds": 420
+            },
+            {
+              "id": 168,
+              "title": "Wandering Waves",
+              "track_number": 8,
+              "duration_seconds": 193
+            },
+            {
+              "id": 169,
+              "title": "Satellites in the Dark",
+              "track_number": 9,
+              "duration_seconds": 123
+            },
+            {
+              "id": 170,
+              "title": "Roads in the Dark",
+              "track_number": 10,
+              "duration_seconds": 302
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "title": "Daylight Savings",
+          "release_year": 2025,
+          "songs": [
+            {
+              "id": 171,
+              "title": "Chasing Dreams",
+              "track_number": 1,
+              "duration_seconds": 264
+            },
+            {
+              "id": 172,
+              "title": "Wandering Satellites",
+              "track_number": 2,
+              "duration_seconds": 131
+            },
+            {
+              "id": 173,
+              "title": "Hold On to the Summer",
+              "track_number": 3,
+              "duration_seconds": 299
+            },
+            {
+              "id": 174,
+              "title": "Restless Roads",
+              "track_number": 4,
+              "duration_seconds": 284
+            },
+            {
+              "id": 175,
+              "title": "Electric Summer",
+              "track_number": 5,
+              "duration_seconds": 360
+            },
+            {
+              "id": 176,
+              "title": "Distant Ghosts",
+              "track_number": 6,
+              "duration_seconds": 345
+            },
+            {
+              "id": 177,
+              "title": "The Heart Are Distant",
+              "track_number": 7,
+              "duration_seconds": 377
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Paper Wolves",
+      "genre": "Ambient",
+      "albums": [
+        {
+          "id": 18,
+          "title": "Glass Houses",
+          "release_year": 2004,
+          "songs": [
+            {
+              "id": 178,
+              "title": "Chasing Streets",
+              "track_number": 1,
+              "duration_seconds": 154
+            },
+            {
+              "id": 179,
+              "title": "Mirrors in the Dark",
+              "track_number": 2,
+              "duration_seconds": 234
+            },
+            {
+              "id": 180,
+              "title": "Hollow Like Satellites",
+              "track_number": 3,
+              "duration_seconds": 304
+            },
+            {
+              "id": 181,
+              "title": "Hold On to the Mirrors",
+              "track_number": 4,
+              "duration_seconds": 276
+            },
+            {
+              "id": 182,
+              "title": "The Skyline Are Fading",
+              "track_number": 5,
+              "duration_seconds": 291
+            },
+            {
+              "id": 183,
+              "title": "Letters in the Dark",
+              "track_number": 6,
+              "duration_seconds": 415
+            },
+            {
+              "id": 184,
+              "title": "Rain in the Dark",
+              "track_number": 7,
+              "duration_seconds": 374
+            },
+            {
+              "id": 185,
+              "title": "Chasing Skyline",
+              "track_number": 8,
+              "duration_seconds": 318
+            },
+            {
+              "id": 186,
+              "title": "Restless Like Shadows",
+              "track_number": 9,
+              "duration_seconds": 233
+            },
+            {
+              "id": 187,
+              "title": "Bright Like Dreams",
+              "track_number": 10,
+              "duration_seconds": 361
+            },
+            {
+              "id": 188,
+              "title": "Wandering Like Rain",
+              "track_number": 11,
+              "duration_seconds": 157
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "title": "Field Notes",
+          "release_year": 2013,
+          "songs": [
+            {
+              "id": 189,
+              "title": "Chasing Roads",
+              "track_number": 1,
+              "duration_seconds": 407
+            },
+            {
+              "id": 190,
+              "title": "Hold On to the Fire",
+              "track_number": 2,
+              "duration_seconds": 381
+            },
+            {
+              "id": 191,
+              "title": "Hold On to the Dreams",
+              "track_number": 3,
+              "duration_seconds": 391
+            },
+            {
+              "id": 192,
+              "title": "Quiet Like Letters",
+              "track_number": 4,
+              "duration_seconds": 238
+            },
+            {
+              "id": 193,
+              "title": "Chasing Dreams",
+              "track_number": 5,
+              "duration_seconds": 208
+            },
+            {
+              "id": 194,
+              "title": "Under Wandering Dreams",
+              "track_number": 6,
+              "duration_seconds": 204
+            },
+            {
+              "id": 195,
+              "title": "Quiet Like Dreams",
+              "track_number": 7,
+              "duration_seconds": 411
+            },
+            {
+              "id": 196,
+              "title": "Under Hollow Letters",
+              "track_number": 8,
+              "duration_seconds": 161
+            },
+            {
+              "id": 197,
+              "title": "Chasing Skyline",
+              "track_number": 9,
+              "duration_seconds": 294
+            },
+            {
+              "id": 198,
+              "title": "The Rain Are Quiet",
+              "track_number": 10,
+              "duration_seconds": 383
+            },
+            {
+              "id": 199,
+              "title": "Restless Letters",
+              "track_number": 11,
+              "duration_seconds": 174
+            },
+            {
+              "id": 200,
+              "title": "Falling Like Waves",
+              "track_number": 12,
+              "duration_seconds": 116
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "title": "Slow Burn",
+          "release_year": 2009,
+          "songs": [
+            {
+              "id": 201,
+              "title": "Fading Like Ghosts",
+              "track_number": 1,
+              "duration_seconds": 204
+            },
+            {
+              "id": 202,
+              "title": "Quiet Waves",
+              "track_number": 2,
+              "duration_seconds": 354
+            },
+            {
+              "id": 203,
+              "title": "Electric Highway",
+              "track_number": 3,
+              "duration_seconds": 315
+            },
+            {
+              "id": 204,
+              "title": "Falling Like Satellites",
+              "track_number": 4,
+              "duration_seconds": 137
+            },
+            {
+              "id": 205,
+              "title": "The Shadows Are Golden",
+              "track_number": 5,
+              "duration_seconds": 398
+            },
+            {
+              "id": 206,
+              "title": "Skyline in the Dark",
+              "track_number": 6,
+              "duration_seconds": 170
+            },
+            {
+              "id": 207,
+              "title": "Under Wandering Summer",
+              "track_number": 7,
+              "duration_seconds": 420
+            },
+            {
+              "id": 208,
+              "title": "Chasing Fire",
+              "track_number": 8,
+              "duration_seconds": 304
+            },
+            {
+              "id": 209,
+              "title": "Gentle Like Mirrors",
+              "track_number": 9,
+              "duration_seconds": 262
+            },
+            {
+              "id": 210,
+              "title": "No More Satellites",
+              "track_number": 10,
+              "duration_seconds": 140
+            },
+            {
+              "id": 211,
+              "title": "Wandering Skyline",
+              "track_number": 11,
+              "duration_seconds": 218
+            },
+            {
+              "id": 212,
+              "title": "Highway in the Dark",
+              "track_number": 12,
+              "duration_seconds": 190
+            },
+            {
+              "id": 213,
+              "title": "Golden Rain",
+              "track_number": 13,
+              "duration_seconds": 319
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "title": "Understory",
+          "release_year": 1997,
+          "songs": [
+            {
+              "id": 214,
+              "title": "Broken Letters",
+              "track_number": 1,
+              "duration_seconds": 254
+            },
+            {
+              "id": 215,
+              "title": "Falling Like Roads",
+              "track_number": 2,
+              "duration_seconds": 229
+            },
+            {
+              "id": 216,
+              "title": "Shadows in the Dark",
+              "track_number": 3,
+              "duration_seconds": 411
+            },
+            {
+              "id": 217,
+              "title": "Chasing Highway",
+              "track_number": 4,
+              "duration_seconds": 388
+            },
+            {
+              "id": 218,
+              "title": "Chasing Heart",
+              "track_number": 5,
+              "duration_seconds": 246
+            },
+            {
+              "id": 219,
+              "title": "The Rain Are Falling",
+              "track_number": 6,
+              "duration_seconds": 194
+            },
+            {
+              "id": 220,
+              "title": "Dreams in the Dark",
+              "track_number": 7,
+              "duration_seconds": 401
+            },
+            {
+              "id": 221,
+              "title": "Highway in the Dark",
+              "track_number": 8,
+              "duration_seconds": 349
+            },
+            {
+              "id": 222,
+              "title": "Summer in the Dark",
+              "track_number": 9,
+              "duration_seconds": 249
+            },
+            {
+              "id": 223,
+              "title": "Under Restless Mirrors",
+              "track_number": 10,
+              "duration_seconds": 334
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Broken Foxes",
+      "genre": "Folk",
+      "albums": [
+        {
+          "id": 22,
+          "title": "Glass Houses",
+          "release_year": 2008,
+          "songs": [
+            {
+              "id": 224,
+              "title": "Broken Roads",
+              "track_number": 1,
+              "duration_seconds": 404
+            },
+            {
+              "id": 225,
+              "title": "Wandering Roads",
+              "track_number": 2,
+              "duration_seconds": 247
+            },
+            {
+              "id": 226,
+              "title": "Wandering Shadows",
+              "track_number": 3,
+              "duration_seconds": 199
+            },
+            {
+              "id": 227,
+              "title": "Restless Like Roads",
+              "track_number": 4,
+              "duration_seconds": 336
+            },
+            {
+              "id": 228,
+              "title": "Satellites in the Dark",
+              "track_number": 5,
+              "duration_seconds": 333
+            },
+            {
+              "id": 229,
+              "title": "Falling Like Mirrors",
+              "track_number": 6,
+              "duration_seconds": 288
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "title": "Northbound",
+          "release_year": 1998,
+          "songs": [
+            {
+              "id": 230,
+              "title": "Electric Heart",
+              "track_number": 1,
+              "duration_seconds": 278
+            },
+            {
+              "id": 231,
+              "title": "No More Mirrors",
+              "track_number": 2,
+              "duration_seconds": 257
+            },
+            {
+              "id": 232,
+              "title": "No More Shadows",
+              "track_number": 3,
+              "duration_seconds": 391
+            },
+            {
+              "id": 233,
+              "title": "Fading Highway",
+              "track_number": 4,
+              "duration_seconds": 271
+            },
+            {
+              "id": 234,
+              "title": "Highway in the Dark",
+              "track_number": 5,
+              "duration_seconds": 316
+            },
+            {
+              "id": 235,
+              "title": "Under Electric Rain",
+              "track_number": 6,
+              "duration_seconds": 387
+            },
+            {
+              "id": 236,
+              "title": "Distant Like Rain",
+              "track_number": 7,
+              "duration_seconds": 206
+            },
+            {
+              "id": 237,
+              "title": "Under Burning Satellites",
+              "track_number": 8,
+              "duration_seconds": 365
+            },
+            {
+              "id": 238,
+              "title": "Wandering Like Rain",
+              "track_number": 9,
+              "duration_seconds": 214
+            },
+            {
+              "id": 239,
+              "title": "Heart in the Dark",
+              "track_number": 10,
+              "duration_seconds": 257
+            },
+            {
+              "id": 240,
+              "title": "Gentle Like Dreams",
+              "track_number": 11,
+              "duration_seconds": 358
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "title": "Afterglow",
+          "release_year": 2005,
+          "songs": [
+            {
+              "id": 241,
+              "title": "The Fire Are Quiet",
+              "track_number": 1,
+              "duration_seconds": 117
+            },
+            {
+              "id": 242,
+              "title": "Under Distant Highway",
+              "track_number": 2,
+              "duration_seconds": 225
+            },
+            {
+              "id": 243,
+              "title": "Fading Highway",
+              "track_number": 3,
+              "duration_seconds": 188
+            },
+            {
+              "id": 244,
+              "title": "Gentle Like Dreams",
+              "track_number": 4,
+              "duration_seconds": 259
+            },
+            {
+              "id": 245,
+              "title": "Under Lonely Letters",
+              "track_number": 5,
+              "duration_seconds": 322
+            },
+            {
+              "id": 246,
+              "title": "Fading Like Skyline",
+              "track_number": 6,
+              "duration_seconds": 343
+            },
+            {
+              "id": 247,
+              "title": "Under Golden Summer",
+              "track_number": 7,
+              "duration_seconds": 207
+            },
+            {
+              "id": 248,
+              "title": "Under Lonely Streets",
+              "track_number": 8,
+              "duration_seconds": 179
+            },
+            {
+              "id": 249,
+              "title": "Quiet Shadows",
+              "track_number": 9,
+              "duration_seconds": 322
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "title": "Fever Dream",
+          "release_year": 1998,
+          "songs": [
+            {
+              "id": 250,
+              "title": "Quiet Dreams",
+              "track_number": 1,
+              "duration_seconds": 262
+            },
+            {
+              "id": 251,
+              "title": "Electric Like Heart",
+              "track_number": 2,
+              "duration_seconds": 338
+            },
+            {
+              "id": 252,
+              "title": "Under Fading Ghosts",
+              "track_number": 3,
+              "duration_seconds": 280
+            },
+            {
+              "id": 253,
+              "title": "Under Wandering Fire",
+              "track_number": 4,
+              "duration_seconds": 303
+            },
+            {
+              "id": 254,
+              "title": "Gentle Like Ghosts",
+              "track_number": 5,
+              "duration_seconds": 206
+            },
+            {
+              "id": 255,
+              "title": "Chasing Summer",
+              "track_number": 6,
+              "duration_seconds": 229
+            },
+            {
+              "id": 256,
+              "title": "No More Ghosts",
+              "track_number": 7,
+              "duration_seconds": 352
+            },
+            {
+              "id": 257,
+              "title": "No More Roads",
+              "track_number": 8,
+              "duration_seconds": 187
+            },
+            {
+              "id": 258,
+              "title": "Midnight Like Heart",
+              "track_number": 9,
+              "duration_seconds": 367
+            },
+            {
+              "id": 259,
+              "title": "Hold On to the Highway",
+              "track_number": 10,
+              "duration_seconds": 335
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Silent Wolves",
+      "genre": "Folk",
+      "albums": [
+        {
+          "id": 26,
+          "title": "Paper Moons",
+          "release_year": 2009,
+          "songs": [
+            {
+              "id": 260,
+              "title": "Wandering Like Letters",
+              "track_number": 1,
+              "duration_seconds": 283
+            },
+            {
+              "id": 261,
+              "title": "No More Highway",
+              "track_number": 2,
+              "duration_seconds": 278
+            },
+            {
+              "id": 262,
+              "title": "Under Distant Ghosts",
+              "track_number": 3,
+              "duration_seconds": 359
+            },
+            {
+              "id": 263,
+              "title": "Under Midnight Satellites",
+              "track_number": 4,
+              "duration_seconds": 145
+            },
+            {
+              "id": 264,
+              "title": "Chasing Roads",
+              "track_number": 5,
+              "duration_seconds": 257
+            },
+            {
+              "id": 265,
+              "title": "Chasing Highway",
+              "track_number": 6,
+              "duration_seconds": 332
+            },
+            {
+              "id": 266,
+              "title": "Wandering Roads",
+              "track_number": 7,
+              "duration_seconds": 161
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "title": "Low Tide",
+          "release_year": 2013,
+          "songs": [
+            {
+              "id": 267,
+              "title": "Midnight Ghosts",
+              "track_number": 1,
+              "duration_seconds": 138
+            },
+            {
+              "id": 268,
+              "title": "Ghosts in the Dark",
+              "track_number": 2,
+              "duration_seconds": 330
+            },
+            {
+              "id": 269,
+              "title": "The Fire Are Broken",
+              "track_number": 3,
+              "duration_seconds": 320
+            },
+            {
+              "id": 270,
+              "title": "The Heart Are Golden",
+              "track_number": 4,
+              "duration_seconds": 150
+            },
+            {
+              "id": 271,
+              "title": "No More Roads",
+              "track_number": 5,
+              "duration_seconds": 233
+            },
+            {
+              "id": 272,
+              "title": "Gentle Like Satellites",
+              "track_number": 6,
+              "duration_seconds": 183
+            },
+            {
+              "id": 273,
+              "title": "Chasing Roads",
+              "track_number": 7,
+              "duration_seconds": 240
+            },
+            {
+              "id": 274,
+              "title": "Quiet Like Roads",
+              "track_number": 8,
+              "duration_seconds": 114
+            },
+            {
+              "id": 275,
+              "title": "Gentle Like Letters",
+              "track_number": 9,
+              "duration_seconds": 389
+            },
+            {
+              "id": 276,
+              "title": "The Mirrors Are Falling",
+              "track_number": 10,
+              "duration_seconds": 286
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "title": "Slow Burn",
+          "release_year": 2024,
+          "songs": [
+            {
+              "id": 277,
+              "title": "Waves in the Dark",
+              "track_number": 1,
+              "duration_seconds": 264
+            },
+            {
+              "id": 278,
+              "title": "Chasing Waves",
+              "track_number": 2,
+              "duration_seconds": 357
+            },
+            {
+              "id": 279,
+              "title": "Broken Summer",
+              "track_number": 3,
+              "duration_seconds": 402
+            },
+            {
+              "id": 280,
+              "title": "Hold On to the Letters",
+              "track_number": 4,
+              "duration_seconds": 261
+            },
+            {
+              "id": 281,
+              "title": "Electric Roads",
+              "track_number": 5,
+              "duration_seconds": 312
+            },
+            {
+              "id": 282,
+              "title": "Satellites in the Dark",
+              "track_number": 6,
+              "duration_seconds": 135
+            },
+            {
+              "id": 283,
+              "title": "Electric Like Streets",
+              "track_number": 7,
+              "duration_seconds": 256
+            },
+            {
+              "id": 284,
+              "title": "Chasing Shadows",
+              "track_number": 8,
+              "duration_seconds": 290
+            },
+            {
+              "id": 285,
+              "title": "Chasing Skyline",
+              "track_number": 9,
+              "duration_seconds": 238
+            },
+            {
+              "id": 286,
+              "title": "The Highway Are Bright",
+              "track_number": 10,
+              "duration_seconds": 130
+            },
+            {
+              "id": 287,
+              "title": "Mirrors in the Dark",
+              "track_number": 11,
+              "duration_seconds": 127
+            },
+            {
+              "id": 288,
+              "title": "Hold On to the Heart",
+              "track_number": 12,
+              "duration_seconds": 156
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Broken Atlas",
+      "genre": "Electronic",
+      "albums": [
+        {
+          "id": 29,
+          "title": "Paper Moons",
+          "release_year": 1999,
+          "songs": [
+            {
+              "id": 289,
+              "title": "Hold On to the Fire",
+              "track_number": 1,
+              "duration_seconds": 249
+            },
+            {
+              "id": 290,
+              "title": "The Streets Are Quiet",
+              "track_number": 2,
+              "duration_seconds": 356
+            },
+            {
+              "id": 291,
+              "title": "Waves in the Dark",
+              "track_number": 3,
+              "duration_seconds": 283
+            },
+            {
+              "id": 292,
+              "title": "Fading Highway",
+              "track_number": 4,
+              "duration_seconds": 182
+            },
+            {
+              "id": 293,
+              "title": "Chasing Roads",
+              "track_number": 5,
+              "duration_seconds": 313
+            },
+            {
+              "id": 294,
+              "title": "Under Burning Highway",
+              "track_number": 6,
+              "duration_seconds": 312
+            },
+            {
+              "id": 295,
+              "title": "Quiet Fire",
+              "track_number": 7,
+              "duration_seconds": 173
+            },
+            {
+              "id": 296,
+              "title": "Burning Like Roads",
+              "track_number": 8,
+              "duration_seconds": 244
+            },
+            {
+              "id": 297,
+              "title": "No More Roads",
+              "track_number": 9,
+              "duration_seconds": 300
+            },
+            {
+              "id": 298,
+              "title": "Bright Skyline",
+              "track_number": 10,
+              "duration_seconds": 351
+            },
+            {
+              "id": 299,
+              "title": "Hollow Streets",
+              "track_number": 11,
+              "duration_seconds": 397
+            },
+            {
+              "id": 300,
+              "title": "Hold On to the Satellites",
+              "track_number": 12,
+              "duration_seconds": 223
+            },
+            {
+              "id": 301,
+              "title": "Bright Waves",
+              "track_number": 13,
+              "duration_seconds": 347
+            },
+            {
+              "id": 302,
+              "title": "Summer in the Dark",
+              "track_number": 14,
+              "duration_seconds": 169
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "title": "Wavelength",
+          "release_year": 2001,
+          "songs": [
+            {
+              "id": 303,
+              "title": "Highway in the Dark",
+              "track_number": 1,
+              "duration_seconds": 159
+            },
+            {
+              "id": 304,
+              "title": "Chasing Fire",
+              "track_number": 2,
+              "duration_seconds": 179
+            },
+            {
+              "id": 305,
+              "title": "No More Ghosts",
+              "track_number": 3,
+              "duration_seconds": 386
+            },
+            {
+              "id": 306,
+              "title": "No More Dreams",
+              "track_number": 4,
+              "duration_seconds": 189
+            },
+            {
+              "id": 307,
+              "title": "No More Highway",
+              "track_number": 5,
+              "duration_seconds": 360
+            },
+            {
+              "id": 308,
+              "title": "No More Rain",
+              "track_number": 6,
+              "duration_seconds": 299
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Golden Kites",
+      "genre": "Synthpop",
+      "albums": [
+        {
+          "id": 31,
+          "title": "Overgrown",
+          "release_year": 1998,
+          "songs": [
+            {
+              "id": 309,
+              "title": "Under Gentle Roads",
+              "track_number": 1,
+              "duration_seconds": 293
+            },
+            {
+              "id": 310,
+              "title": "Distant Letters",
+              "track_number": 2,
+              "duration_seconds": 207
+            },
+            {
+              "id": 311,
+              "title": "Electric Waves",
+              "track_number": 3,
+              "duration_seconds": 342
+            },
+            {
+              "id": 312,
+              "title": "Bright Skyline",
+              "track_number": 4,
+              "duration_seconds": 415
+            },
+            {
+              "id": 313,
+              "title": "Midnight Shadows",
+              "track_number": 5,
+              "duration_seconds": 280
+            },
+            {
+              "id": 314,
+              "title": "Chasing Shadows",
+              "track_number": 6,
+              "duration_seconds": 399
+            },
+            {
+              "id": 315,
+              "title": "Chasing Waves",
+              "track_number": 7,
+              "duration_seconds": 393
+            },
+            {
+              "id": 316,
+              "title": "Chasing Skyline",
+              "track_number": 8,
+              "duration_seconds": 229
+            },
+            {
+              "id": 317,
+              "title": "Hold On to the Heart",
+              "track_number": 9,
+              "duration_seconds": 415
+            },
+            {
+              "id": 318,
+              "title": "Quiet Waves",
+              "track_number": 10,
+              "duration_seconds": 184
+            },
+            {
+              "id": 319,
+              "title": "The Letters Are Restless",
+              "track_number": 11,
+              "duration_seconds": 199
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "title": "Afterglow",
+          "release_year": 1996,
+          "songs": [
+            {
+              "id": 320,
+              "title": "Burning Shadows",
+              "track_number": 1,
+              "duration_seconds": 231
+            },
+            {
+              "id": 321,
+              "title": "Hold On to the Heart",
+              "track_number": 2,
+              "duration_seconds": 245
+            },
+            {
+              "id": 322,
+              "title": "Golden Dreams",
+              "track_number": 3,
+              "duration_seconds": 325
+            },
+            {
+              "id": 323,
+              "title": "Under Falling Dreams",
+              "track_number": 4,
+              "duration_seconds": 142
+            },
+            {
+              "id": 324,
+              "title": "Fading Like Shadows",
+              "track_number": 5,
+              "duration_seconds": 295
+            },
+            {
+              "id": 325,
+              "title": "Under Hollow Highway",
+              "track_number": 6,
+              "duration_seconds": 341
+            },
+            {
+              "id": 326,
+              "title": "Under Broken Satellites",
+              "track_number": 7,
+              "duration_seconds": 132
+            },
+            {
+              "id": 327,
+              "title": "Under Quiet Mirrors",
+              "track_number": 8,
+              "duration_seconds": 125
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "title": "Understory",
+          "release_year": 2006,
+          "songs": [
+            {
+              "id": 328,
+              "title": "No More Highway",
+              "track_number": 1,
+              "duration_seconds": 361
+            },
+            {
+              "id": 329,
+              "title": "Falling Like Streets",
+              "track_number": 2,
+              "duration_seconds": 151
+            },
+            {
+              "id": 330,
+              "title": "Hold On to the Heart",
+              "track_number": 3,
+              "duration_seconds": 143
+            },
+            {
+              "id": 331,
+              "title": "The Satellites Are Quiet",
+              "track_number": 4,
+              "duration_seconds": 409
+            },
+            {
+              "id": 332,
+              "title": "Under Lonely Ghosts",
+              "track_number": 5,
+              "duration_seconds": 305
+            },
+            {
+              "id": 333,
+              "title": "Under Quiet Mirrors",
+              "track_number": 6,
+              "duration_seconds": 368
+            },
+            {
+              "id": 334,
+              "title": "No More Shadows",
+              "track_number": 7,
+              "duration_seconds": 168
+            },
+            {
+              "id": 335,
+              "title": "Under Lonely Waves",
+              "track_number": 8,
+              "duration_seconds": 220
+            },
+            {
+              "id": 336,
+              "title": "No More Streets",
+              "track_number": 9,
+              "duration_seconds": 226
+            },
+            {
+              "id": 337,
+              "title": "No More Waves",
+              "track_number": 10,
+              "duration_seconds": 342
+            },
+            {
+              "id": 338,
+              "title": "No More Dreams",
+              "track_number": 11,
+              "duration_seconds": 158
+            },
+            {
+              "id": 339,
+              "title": "Hold On to the Ghosts",
+              "track_number": 12,
+              "duration_seconds": 240
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Hollow Rivers",
+      "genre": "Ambient",
+      "albums": [
+        {
+          "id": 34,
+          "title": "Small Hours",
+          "release_year": 2002,
+          "songs": [
+            {
+              "id": 340,
+              "title": "No More Dreams",
+              "track_number": 1,
+              "duration_seconds": 300
+            },
+            {
+              "id": 341,
+              "title": "The Rain Are Restless",
+              "track_number": 2,
+              "duration_seconds": 410
+            },
+            {
+              "id": 342,
+              "title": "Under Restless Ghosts",
+              "track_number": 3,
+              "duration_seconds": 172
+            },
+            {
+              "id": 343,
+              "title": "No More Waves",
+              "track_number": 4,
+              "duration_seconds": 326
+            },
+            {
+              "id": 344,
+              "title": "Quiet Satellites",
+              "track_number": 5,
+              "duration_seconds": 269
+            },
+            {
+              "id": 345,
+              "title": "Hold On to the Satellites",
+              "track_number": 6,
+              "duration_seconds": 369
+            },
+            {
+              "id": 346,
+              "title": "Chasing Roads",
+              "track_number": 7,
+              "duration_seconds": 356
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Neon Harbor",
+      "genre": "Folk",
+      "albums": [
+        {
+          "id": 35,
+          "title": "Glass Houses",
+          "release_year": 2019,
+          "songs": [
+            {
+              "id": 347,
+              "title": "No More Fire",
+              "track_number": 1,
+              "duration_seconds": 395
+            },
+            {
+              "id": 348,
+              "title": "Hollow Streets",
+              "track_number": 2,
+              "duration_seconds": 246
+            },
+            {
+              "id": 349,
+              "title": "Golden Letters",
+              "track_number": 3,
+              "duration_seconds": 268
+            },
+            {
+              "id": 350,
+              "title": "Hold On to the Rain",
+              "track_number": 4,
+              "duration_seconds": 202
+            },
+            {
+              "id": 351,
+              "title": "The Roads Are Hollow",
+              "track_number": 5,
+              "duration_seconds": 315
+            },
+            {
+              "id": 352,
+              "title": "Golden Dreams",
+              "track_number": 6,
+              "duration_seconds": 125
+            },
+            {
+              "id": 353,
+              "title": "Lonely Fire",
+              "track_number": 7,
+              "duration_seconds": 220
+            },
+            {
+              "id": 354,
+              "title": "No More Mirrors",
+              "track_number": 8,
+              "duration_seconds": 284
+            },
+            {
+              "id": 355,
+              "title": "The Letters Are Burning",
+              "track_number": 9,
+              "duration_seconds": 276
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Hollow Engine",
+      "genre": "Indie Rock",
+      "albums": [
+        {
+          "id": 36,
+          "title": "Wavelength",
+          "release_year": 2025,
+          "songs": [
+            {
+              "id": 356,
+              "title": "Roads in the Dark",
+              "track_number": 1,
+              "duration_seconds": 327
+            },
+            {
+              "id": 357,
+              "title": "Hollow Like Mirrors",
+              "track_number": 2,
+              "duration_seconds": 322
+            },
+            {
+              "id": 358,
+              "title": "Shadows in the Dark",
+              "track_number": 3,
+              "duration_seconds": 372
+            },
+            {
+              "id": 359,
+              "title": "Burning Summer",
+              "track_number": 4,
+              "duration_seconds": 166
+            },
+            {
+              "id": 360,
+              "title": "Restless Like Roads",
+              "track_number": 5,
+              "duration_seconds": 267
+            },
+            {
+              "id": 361,
+              "title": "Broken Summer",
+              "track_number": 6,
+              "duration_seconds": 416
+            },
+            {
+              "id": 362,
+              "title": "Midnight Skyline",
+              "track_number": 7,
+              "duration_seconds": 264
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "title": "Daylight Savings",
+          "release_year": 2004,
+          "songs": [
+            {
+              "id": 363,
+              "title": "Ghosts in the Dark",
+              "track_number": 1,
+              "duration_seconds": 171
+            },
+            {
+              "id": 364,
+              "title": "Fading Dreams",
+              "track_number": 2,
+              "duration_seconds": 330
+            },
+            {
+              "id": 365,
+              "title": "The Summer Are Golden",
+              "track_number": 3,
+              "duration_seconds": 382
+            },
+            {
+              "id": 366,
+              "title": "Chasing Fire",
+              "track_number": 4,
+              "duration_seconds": 291
+            },
+            {
+              "id": 367,
+              "title": "Distant Waves",
+              "track_number": 5,
+              "duration_seconds": 131
+            },
+            {
+              "id": 368,
+              "title": "No More Mirrors",
+              "track_number": 6,
+              "duration_seconds": 149
+            },
+            {
+              "id": 369,
+              "title": "Hold On to the Summer",
+              "track_number": 7,
+              "duration_seconds": 403
+            },
+            {
+              "id": 370,
+              "title": "No More Roads",
+              "track_number": 8,
+              "duration_seconds": 323
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Golden Rivers",
+      "genre": "Jazz",
+      "albums": [
+        {
+          "id": 38,
+          "title": "Low Tide",
+          "release_year": 1999,
+          "songs": [
+            {
+              "id": 371,
+              "title": "Hold On to the Summer",
+              "track_number": 1,
+              "duration_seconds": 164
+            },
+            {
+              "id": 372,
+              "title": "Chasing Satellites",
+              "track_number": 2,
+              "duration_seconds": 315
+            },
+            {
+              "id": 373,
+              "title": "Under Falling Summer",
+              "track_number": 3,
+              "duration_seconds": 268
+            },
+            {
+              "id": 374,
+              "title": "Hold On to the Ghosts",
+              "track_number": 4,
+              "duration_seconds": 196
+            },
+            {
+              "id": 375,
+              "title": "Restless Roads",
+              "track_number": 5,
+              "duration_seconds": 168
+            },
+            {
+              "id": 376,
+              "title": "Under Restless Skyline",
+              "track_number": 6,
+              "duration_seconds": 288
+            },
+            {
+              "id": 377,
+              "title": "Hold On to the Waves",
+              "track_number": 7,
+              "duration_seconds": 185
+            },
+            {
+              "id": 378,
+              "title": "Chasing Heart",
+              "track_number": 8,
+              "duration_seconds": 241
+            },
+            {
+              "id": 379,
+              "title": "The Shadows Are Wandering",
+              "track_number": 9,
+              "duration_seconds": 148
+            },
+            {
+              "id": 380,
+              "title": "The Roads Are Wandering",
+              "track_number": 10,
+              "duration_seconds": 362
+            },
+            {
+              "id": 381,
+              "title": "Wandering Like Satellites",
+              "track_number": 11,
+              "duration_seconds": 406
+            },
+            {
+              "id": 382,
+              "title": "Bright Like Streets",
+              "track_number": 12,
+              "duration_seconds": 399
+            },
+            {
+              "id": 383,
+              "title": "Hold On to the Roads",
+              "track_number": 13,
+              "duration_seconds": 271
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "title": "Runaway",
+          "release_year": 2009,
+          "songs": [
+            {
+              "id": 384,
+              "title": "Fading Like Roads",
+              "track_number": 1,
+              "duration_seconds": 265
+            },
+            {
+              "id": 385,
+              "title": "Rain in the Dark",
+              "track_number": 2,
+              "duration_seconds": 290
+            },
+            {
+              "id": 386,
+              "title": "Under Falling Letters",
+              "track_number": 3,
+              "duration_seconds": 346
+            },
+            {
+              "id": 387,
+              "title": "Midnight Like Rain",
+              "track_number": 4,
+              "duration_seconds": 298
+            },
+            {
+              "id": 388,
+              "title": "Roads in the Dark",
+              "track_number": 5,
+              "duration_seconds": 156
+            },
+            {
+              "id": 389,
+              "title": "Under Distant Mirrors",
+              "track_number": 6,
+              "duration_seconds": 407
+            },
+            {
+              "id": 390,
+              "title": "Under Wandering Dreams",
+              "track_number": 7,
+              "duration_seconds": 131
+            }
+          ]
+        },
+        {
+          "id": 40,
+          "title": "Daylight Savings",
+          "release_year": 2016,
+          "songs": [
+            {
+              "id": 391,
+              "title": "Restless Like Heart",
+              "track_number": 1,
+              "duration_seconds": 141
+            },
+            {
+              "id": 392,
+              "title": "Falling Like Shadows",
+              "track_number": 2,
+              "duration_seconds": 285
+            },
+            {
+              "id": 393,
+              "title": "Restless Roads",
+              "track_number": 3,
+              "duration_seconds": 198
+            },
+            {
+              "id": 394,
+              "title": "Broken Dreams",
+              "track_number": 4,
+              "duration_seconds": 334
+            },
+            {
+              "id": 395,
+              "title": "Restless Like Fire",
+              "track_number": 5,
+              "duration_seconds": 191
+            },
+            {
+              "id": 396,
+              "title": "Hold On to the Streets",
+              "track_number": 6,
+              "duration_seconds": 254
+            },
+            {
+              "id": 397,
+              "title": "No More Shadows",
+              "track_number": 7,
+              "duration_seconds": 283
+            },
+            {
+              "id": 398,
+              "title": "Wandering Roads",
+              "track_number": 8,
+              "duration_seconds": 281
+            },
+            {
+              "id": 399,
+              "title": "Burning Highway",
+              "track_number": 9,
+              "duration_seconds": 395
+            },
+            {
+              "id": 400,
+              "title": "No More Letters",
+              "track_number": 10,
+              "duration_seconds": 418
+            },
+            {
+              "id": 401,
+              "title": "The Highway Are Burning",
+              "track_number": 11,
+              "duration_seconds": 408
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Amber Atlas",
+      "genre": "Indie Rock",
+      "albums": [
+        {
+          "id": 41,
+          "title": "Paper Moons",
+          "release_year": 2011,
+          "songs": [
+            {
+              "id": 402,
+              "title": "Summer in the Dark",
+              "track_number": 1,
+              "duration_seconds": 278
+            },
+            {
+              "id": 403,
+              "title": "The Dreams Are Bright",
+              "track_number": 2,
+              "duration_seconds": 379
+            },
+            {
+              "id": 404,
+              "title": "Bright Roads",
+              "track_number": 3,
+              "duration_seconds": 326
+            },
+            {
+              "id": 405,
+              "title": "Under Burning Rain",
+              "track_number": 4,
+              "duration_seconds": 295
+            },
+            {
+              "id": 406,
+              "title": "Skyline in the Dark",
+              "track_number": 5,
+              "duration_seconds": 284
+            },
+            {
+              "id": 407,
+              "title": "Broken Like Skyline",
+              "track_number": 6,
+              "duration_seconds": 180
+            },
+            {
+              "id": 408,
+              "title": "The Letters Are Falling",
+              "track_number": 7,
+              "duration_seconds": 161
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "title": "Fever Dream",
+          "release_year": 2025,
+          "songs": [
+            {
+              "id": 409,
+              "title": "Hold On to the Shadows",
+              "track_number": 1,
+              "duration_seconds": 177
+            },
+            {
+              "id": 410,
+              "title": "No More Heart",
+              "track_number": 2,
+              "duration_seconds": 202
+            },
+            {
+              "id": 411,
+              "title": "The Mirrors Are Lonely",
+              "track_number": 3,
+              "duration_seconds": 132
+            },
+            {
+              "id": 412,
+              "title": "No More Roads",
+              "track_number": 4,
+              "duration_seconds": 231
+            },
+            {
+              "id": 413,
+              "title": "Hollow Like Letters",
+              "track_number": 5,
+              "duration_seconds": 339
+            },
+            {
+              "id": 414,
+              "title": "Chasing Skyline",
+              "track_number": 6,
+              "duration_seconds": 268
+            }
+          ]
+        },
+        {
+          "id": 43,
+          "title": "Understory",
+          "release_year": 2021,
+          "songs": [
+            {
+              "id": 415,
+              "title": "Hold On to the Satellites",
+              "track_number": 1,
+              "duration_seconds": 335
+            },
+            {
+              "id": 416,
+              "title": "Wandering Like Letters",
+              "track_number": 2,
+              "duration_seconds": 305
+            },
+            {
+              "id": 417,
+              "title": "Under Restless Summer",
+              "track_number": 3,
+              "duration_seconds": 192
+            },
+            {
+              "id": 418,
+              "title": "Chasing Satellites",
+              "track_number": 4,
+              "duration_seconds": 180
+            },
+            {
+              "id": 419,
+              "title": "Roads in the Dark",
+              "track_number": 5,
+              "duration_seconds": 356
+            },
+            {
+              "id": 420,
+              "title": "Hold On to the Streets",
+              "track_number": 6,
+              "duration_seconds": 162
+            },
+            {
+              "id": 421,
+              "title": "Under Electric Highway",
+              "track_number": 7,
+              "duration_seconds": 255
+            },
+            {
+              "id": 422,
+              "title": "Wandering Heart",
+              "track_number": 8,
+              "duration_seconds": 249
+            },
+            {
+              "id": 423,
+              "title": "Gentle Like Fire",
+              "track_number": 9,
+              "duration_seconds": 185
+            }
+          ]
+        },
+        {
+          "id": 44,
+          "title": "Late Bloom",
+          "release_year": 2019,
+          "songs": [
+            {
+              "id": 424,
+              "title": "Chasing Mirrors",
+              "track_number": 1,
+              "duration_seconds": 288
+            },
+            {
+              "id": 425,
+              "title": "Distant Rain",
+              "track_number": 2,
+              "duration_seconds": 312
+            },
+            {
+              "id": 426,
+              "title": "Under Burning Skyline",
+              "track_number": 3,
+              "duration_seconds": 307
+            },
+            {
+              "id": 427,
+              "title": "Burning Skyline",
+              "track_number": 4,
+              "duration_seconds": 124
+            },
+            {
+              "id": 428,
+              "title": "Hold On to the Highway",
+              "track_number": 5,
+              "duration_seconds": 281
+            },
+            {
+              "id": 429,
+              "title": "The Rain Are Golden",
+              "track_number": 6,
+              "duration_seconds": 256
+            },
+            {
+              "id": 430,
+              "title": "Lonely Like Waves",
+              "track_number": 7,
+              "duration_seconds": 181
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Velvet Engine",
+      "genre": "R&B",
+      "albums": [
+        {
+          "id": 45,
+          "title": "Afterglow",
+          "release_year": 2012,
+          "songs": [
+            {
+              "id": 431,
+              "title": "Chasing Heart",
+              "track_number": 1,
+              "duration_seconds": 390
+            },
+            {
+              "id": 432,
+              "title": "Under Distant Highway",
+              "track_number": 2,
+              "duration_seconds": 257
+            },
+            {
+              "id": 433,
+              "title": "Chasing Highway",
+              "track_number": 3,
+              "duration_seconds": 134
+            },
+            {
+              "id": 434,
+              "title": "Chasing Roads",
+              "track_number": 4,
+              "duration_seconds": 344
+            },
+            {
+              "id": 435,
+              "title": "Falling Waves",
+              "track_number": 5,
+              "duration_seconds": 365
+            },
+            {
+              "id": 436,
+              "title": "Under Midnight Roads",
+              "track_number": 6,
+              "duration_seconds": 373
+            },
+            {
+              "id": 437,
+              "title": "Rain in the Dark",
+              "track_number": 7,
+              "duration_seconds": 290
+            },
+            {
+              "id": 438,
+              "title": "Chasing Summer",
+              "track_number": 8,
+              "duration_seconds": 205
+            },
+            {
+              "id": 439,
+              "title": "Restless Ghosts",
+              "track_number": 9,
+              "duration_seconds": 144
+            },
+            {
+              "id": 440,
+              "title": "Under Restless Fire",
+              "track_number": 10,
+              "duration_seconds": 369
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Silent Orchard",
+      "genre": "Synthpop",
+      "albums": [
+        {
+          "id": 46,
+          "title": "Soft Static",
+          "release_year": 2022,
+          "songs": [
+            {
+              "id": 441,
+              "title": "Rain in the Dark",
+              "track_number": 1,
+              "duration_seconds": 292
+            },
+            {
+              "id": 442,
+              "title": "Burning Skyline",
+              "track_number": 2,
+              "duration_seconds": 163
+            },
+            {
+              "id": 443,
+              "title": "Hold On to the Rain",
+              "track_number": 3,
+              "duration_seconds": 290
+            },
+            {
+              "id": 444,
+              "title": "Under Burning Waves",
+              "track_number": 4,
+              "duration_seconds": 199
+            },
+            {
+              "id": 445,
+              "title": "Lonely Like Mirrors",
+              "track_number": 5,
+              "duration_seconds": 203
+            },
+            {
+              "id": 446,
+              "title": "The Dreams Are Falling",
+              "track_number": 6,
+              "duration_seconds": 344
+            },
+            {
+              "id": 447,
+              "title": "Quiet Skyline",
+              "track_number": 7,
+              "duration_seconds": 132
+            },
+            {
+              "id": 448,
+              "title": "Chasing Rain",
+              "track_number": 8,
+              "duration_seconds": 271
+            },
+            {
+              "id": 449,
+              "title": "Summer in the Dark",
+              "track_number": 9,
+              "duration_seconds": 388
+            },
+            {
+              "id": 450,
+              "title": "Quiet Like Rain",
+              "track_number": 10,
+              "duration_seconds": 207
+            },
+            {
+              "id": 451,
+              "title": "Waves in the Dark",
+              "track_number": 11,
+              "duration_seconds": 134
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Crimson Machine",
+      "genre": "Jazz",
+      "albums": [
+        {
+          "id": 47,
+          "title": "Late Bloom",
+          "release_year": 2006,
+          "songs": [
+            {
+              "id": 452,
+              "title": "Gentle Like Summer",
+              "track_number": 1,
+              "duration_seconds": 283
+            },
+            {
+              "id": 453,
+              "title": "The Dreams Are Fading",
+              "track_number": 2,
+              "duration_seconds": 364
+            },
+            {
+              "id": 454,
+              "title": "Hold On to the Shadows",
+              "track_number": 3,
+              "duration_seconds": 375
+            },
+            {
+              "id": 455,
+              "title": "Highway in the Dark",
+              "track_number": 4,
+              "duration_seconds": 327
+            },
+            {
+              "id": 456,
+              "title": "Distant Satellites",
+              "track_number": 5,
+              "duration_seconds": 202
+            },
+            {
+              "id": 457,
+              "title": "Under Quiet Ghosts",
+              "track_number": 6,
+              "duration_seconds": 162
+            },
+            {
+              "id": 458,
+              "title": "Burning Roads",
+              "track_number": 7,
+              "duration_seconds": 261
+            },
+            {
+              "id": 459,
+              "title": "Satellites in the Dark",
+              "track_number": 8,
+              "duration_seconds": 328
+            },
+            {
+              "id": 460,
+              "title": "The Mirrors Are Lonely",
+              "track_number": 9,
+              "duration_seconds": 289
+            },
+            {
+              "id": 461,
+              "title": "Midnight Like Dreams",
+              "track_number": 10,
+              "duration_seconds": 290
+            },
+            {
+              "id": 462,
+              "title": "No More Roads",
+              "track_number": 11,
+              "duration_seconds": 139
+            },
+            {
+              "id": 463,
+              "title": "Bright Roads",
+              "track_number": 12,
+              "duration_seconds": 317
+            }
+          ]
+        },
+        {
+          "id": 48,
+          "title": "Fever Dream",
+          "release_year": 2010,
+          "songs": [
+            {
+              "id": 464,
+              "title": "Golden Waves",
+              "track_number": 1,
+              "duration_seconds": 334
+            },
+            {
+              "id": 465,
+              "title": "Golden Highway",
+              "track_number": 2,
+              "duration_seconds": 230
+            },
+            {
+              "id": 466,
+              "title": "Hold On to the Summer",
+              "track_number": 3,
+              "duration_seconds": 400
+            },
+            {
+              "id": 467,
+              "title": "Hollow Heart",
+              "track_number": 4,
+              "duration_seconds": 340
+            },
+            {
+              "id": 468,
+              "title": "Hold On to the Mirrors",
+              "track_number": 5,
+              "duration_seconds": 149
+            },
+            {
+              "id": 469,
+              "title": "The Ghosts Are Restless",
+              "track_number": 6,
+              "duration_seconds": 313
+            },
+            {
+              "id": 470,
+              "title": "Hold On to the Letters",
+              "track_number": 7,
+              "duration_seconds": 237
+            },
+            {
+              "id": 471,
+              "title": "Midnight Dreams",
+              "track_number": 8,
+              "duration_seconds": 205
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Broken Echo",
+      "genre": "Indie Rock",
+      "albums": [
+        {
+          "id": 49,
+          "title": "Runaway",
+          "release_year": 2006,
+          "songs": [
+            {
+              "id": 472,
+              "title": "Streets in the Dark",
+              "track_number": 1,
+              "duration_seconds": 361
+            },
+            {
+              "id": 473,
+              "title": "Chasing Heart",
+              "track_number": 2,
+              "duration_seconds": 147
+            },
+            {
+              "id": 474,
+              "title": "Golden Like Streets",
+              "track_number": 3,
+              "duration_seconds": 337
+            },
+            {
+              "id": 475,
+              "title": "Wandering Roads",
+              "track_number": 4,
+              "duration_seconds": 273
+            },
+            {
+              "id": 476,
+              "title": "Hold On to the Highway",
+              "track_number": 5,
+              "duration_seconds": 391
+            },
+            {
+              "id": 477,
+              "title": "Under Quiet Streets",
+              "track_number": 6,
+              "duration_seconds": 263
+            },
+            {
+              "id": 478,
+              "title": "The Dreams Are Lonely",
+              "track_number": 7,
+              "duration_seconds": 199
+            },
+            {
+              "id": 479,
+              "title": "Hold On to the Skyline",
+              "track_number": 8,
+              "duration_seconds": 172
+            },
+            {
+              "id": 480,
+              "title": "Chasing Mirrors",
+              "track_number": 9,
+              "duration_seconds": 123
+            }
+          ]
+        },
+        {
+          "id": 50,
+          "title": "Open Water",
+          "release_year": 1997,
+          "songs": [
+            {
+              "id": 481,
+              "title": "Under Golden Satellites",
+              "track_number": 1,
+              "duration_seconds": 154
+            },
+            {
+              "id": 482,
+              "title": "Quiet Summer",
+              "track_number": 2,
+              "duration_seconds": 355
+            },
+            {
+              "id": 483,
+              "title": "Under Distant Shadows",
+              "track_number": 3,
+              "duration_seconds": 319
+            },
+            {
+              "id": 484,
+              "title": "Golden Ghosts",
+              "track_number": 4,
+              "duration_seconds": 147
+            },
+            {
+              "id": 485,
+              "title": "Fading Like Roads",
+              "track_number": 5,
+              "duration_seconds": 374
+            },
+            {
+              "id": 486,
+              "title": "Hold On to the Streets",
+              "track_number": 6,
+              "duration_seconds": 392
+            },
+            {
+              "id": 487,
+              "title": "The Heart Are Wandering",
+              "track_number": 7,
+              "duration_seconds": 331
+            },
+            {
+              "id": 488,
+              "title": "Under Gentle Waves",
+              "track_number": 8,
+              "duration_seconds": 138
+            },
+            {
+              "id": 489,
+              "title": "Restless Heart",
+              "track_number": 9,
+              "duration_seconds": 265
+            },
+            {
+              "id": 490,
+              "title": "The Ghosts Are Golden",
+              "track_number": 10,
+              "duration_seconds": 225
+            },
+            {
+              "id": 491,
+              "title": "Highway in the Dark",
+              "track_number": 11,
+              "duration_seconds": 238
+            },
+            {
+              "id": 492,
+              "title": "Chasing Fire",
+              "track_number": 12,
+              "duration_seconds": 250
+            },
+            {
+              "id": 493,
+              "title": "The Letters Are Bright",
+              "track_number": 13,
+              "duration_seconds": 383
+            }
+          ]
+        },
+        {
+          "id": 51,
+          "title": "Fever Dream",
+          "release_year": 2002,
+          "songs": [
+            {
+              "id": 494,
+              "title": "The Roads Are Golden",
+              "track_number": 1,
+              "duration_seconds": 419
+            },
+            {
+              "id": 495,
+              "title": "Hold On to the Streets",
+              "track_number": 2,
+              "duration_seconds": 398
+            },
+            {
+              "id": 496,
+              "title": "Electric Waves",
+              "track_number": 3,
+              "duration_seconds": 124
+            },
+            {
+              "id": 497,
+              "title": "Midnight Roads",
+              "track_number": 4,
+              "duration_seconds": 405
+            },
+            {
+              "id": 498,
+              "title": "Skyline in the Dark",
+              "track_number": 5,
+              "duration_seconds": 402
+            },
+            {
+              "id": 499,
+              "title": "No More Roads",
+              "track_number": 6,
+              "duration_seconds": 125
+            },
+            {
+              "id": 500,
+              "title": "Gentle Like Roads",
+              "track_number": 7,
+              "duration_seconds": 389
+            },
+            {
+              "id": 501,
+              "title": "Letters in the Dark",
+              "track_number": 8,
+              "duration_seconds": 357
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Copper Garden",
+      "genre": "Ambient",
+      "albums": [
+        {
+          "id": 52,
+          "title": "Runaway",
+          "release_year": 2011,
+          "songs": [
+            {
+              "id": 502,
+              "title": "Fading Like Skyline",
+              "track_number": 1,
+              "duration_seconds": 284
+            },
+            {
+              "id": 503,
+              "title": "The Waves Are Burning",
+              "track_number": 2,
+              "duration_seconds": 273
+            },
+            {
+              "id": 504,
+              "title": "Hold On to the Heart",
+              "track_number": 3,
+              "duration_seconds": 299
+            },
+            {
+              "id": 505,
+              "title": "Under Restless Highway",
+              "track_number": 4,
+              "duration_seconds": 273
+            },
+            {
+              "id": 506,
+              "title": "Chasing Highway",
+              "track_number": 5,
+              "duration_seconds": 246
+            },
+            {
+              "id": 507,
+              "title": "Broken Like Heart",
+              "track_number": 6,
+              "duration_seconds": 159
+            },
+            {
+              "id": 508,
+              "title": "Quiet Summer",
+              "track_number": 7,
+              "duration_seconds": 324
+            },
+            {
+              "id": 509,
+              "title": "Chasing Streets",
+              "track_number": 8,
+              "duration_seconds": 191
+            },
+            {
+              "id": 510,
+              "title": "Hold On to the Satellites",
+              "track_number": 9,
+              "duration_seconds": 270
+            },
+            {
+              "id": 511,
+              "title": "Chasing Heart",
+              "track_number": 10,
+              "duration_seconds": 365
+            },
+            {
+              "id": 512,
+              "title": "Under Fading Mirrors",
+              "track_number": 11,
+              "duration_seconds": 267
+            },
+            {
+              "id": 513,
+              "title": "Midnight Like Highway",
+              "track_number": 12,
+              "duration_seconds": 311
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Electric Tide",
+      "genre": "Electronic",
+      "albums": [
+        {
+          "id": 53,
+          "title": "Wavelength",
+          "release_year": 2025,
+          "songs": [
+            {
+              "id": 514,
+              "title": "Hollow Like Streets",
+              "track_number": 1,
+              "duration_seconds": 350
+            },
+            {
+              "id": 515,
+              "title": "Rain in the Dark",
+              "track_number": 2,
+              "duration_seconds": 165
+            },
+            {
+              "id": 516,
+              "title": "No More Streets",
+              "track_number": 3,
+              "duration_seconds": 245
+            },
+            {
+              "id": 517,
+              "title": "Hold On to the Summer",
+              "track_number": 4,
+              "duration_seconds": 297
+            },
+            {
+              "id": 518,
+              "title": "Distant Rain",
+              "track_number": 5,
+              "duration_seconds": 401
+            },
+            {
+              "id": 519,
+              "title": "Under Broken Ghosts",
+              "track_number": 6,
+              "duration_seconds": 393
+            },
+            {
+              "id": 520,
+              "title": "Summer in the Dark",
+              "track_number": 7,
+              "duration_seconds": 368
+            },
+            {
+              "id": 521,
+              "title": "Wandering Like Fire",
+              "track_number": 8,
+              "duration_seconds": 253
+            },
+            {
+              "id": 522,
+              "title": "Golden Highway",
+              "track_number": 9,
+              "duration_seconds": 311
+            },
+            {
+              "id": 523,
+              "title": "Hold On to the Ghosts",
+              "track_number": 10,
+              "duration_seconds": 395
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Lunar Lanterns",
+      "genre": "Jazz",
+      "albums": [
+        {
+          "id": 54,
+          "title": "Fever Dream",
+          "release_year": 2010,
+          "songs": [
+            {
+              "id": 524,
+              "title": "Under Midnight Rain",
+              "track_number": 1,
+              "duration_seconds": 129
+            },
+            {
+              "id": 525,
+              "title": "The Ghosts Are Lonely",
+              "track_number": 2,
+              "duration_seconds": 352
+            },
+            {
+              "id": 526,
+              "title": "Under Fading Heart",
+              "track_number": 3,
+              "duration_seconds": 420
+            },
+            {
+              "id": 527,
+              "title": "Under Golden Ghosts",
+              "track_number": 4,
+              "duration_seconds": 273
+            },
+            {
+              "id": 528,
+              "title": "The Satellites Are Distant",
+              "track_number": 5,
+              "duration_seconds": 263
+            },
+            {
+              "id": 529,
+              "title": "Hold On to the Waves",
+              "track_number": 6,
+              "duration_seconds": 370
+            },
+            {
+              "id": 530,
+              "title": "Under Fading Dreams",
+              "track_number": 7,
+              "duration_seconds": 398
+            },
+            {
+              "id": 531,
+              "title": "Waves in the Dark",
+              "track_number": 8,
+              "duration_seconds": 118
+            },
+            {
+              "id": 532,
+              "title": "Hold On to the Roads",
+              "track_number": 9,
+              "duration_seconds": 166
+            },
+            {
+              "id": 533,
+              "title": "No More Letters",
+              "track_number": 10,
+              "duration_seconds": 123
+            },
+            {
+              "id": 534,
+              "title": "Quiet Like Roads",
+              "track_number": 11,
+              "duration_seconds": 406
+            },
+            {
+              "id": 535,
+              "title": "Chasing Rain",
+              "track_number": 12,
+              "duration_seconds": 408
+            }
+          ]
+        },
+        {
+          "id": 55,
+          "title": "Low Tide",
+          "release_year": 2024,
+          "songs": [
+            {
+              "id": 536,
+              "title": "No More Waves",
+              "track_number": 1,
+              "duration_seconds": 234
+            },
+            {
+              "id": 537,
+              "title": "Hollow Dreams",
+              "track_number": 2,
+              "duration_seconds": 166
+            },
+            {
+              "id": 538,
+              "title": "Chasing Mirrors",
+              "track_number": 3,
+              "duration_seconds": 270
+            },
+            {
+              "id": 539,
+              "title": "No More Summer",
+              "track_number": 4,
+              "duration_seconds": 214
+            },
+            {
+              "id": 540,
+              "title": "No More Shadows",
+              "track_number": 5,
+              "duration_seconds": 351
+            },
+            {
+              "id": 541,
+              "title": "Lonely Heart",
+              "track_number": 6,
+              "duration_seconds": 375
+            },
+            {
+              "id": 542,
+              "title": "Chasing Ghosts",
+              "track_number": 7,
+              "duration_seconds": 354
+            },
+            {
+              "id": 543,
+              "title": "Under Distant Ghosts",
+              "track_number": 8,
+              "duration_seconds": 198
+            },
+            {
+              "id": 544,
+              "title": "Gentle Like Fire",
+              "track_number": 9,
+              "duration_seconds": 285
+            },
+            {
+              "id": 545,
+              "title": "Under Burning Roads",
+              "track_number": 10,
+              "duration_seconds": 245
+            },
+            {
+              "id": 546,
+              "title": "Broken Like Skyline",
+              "track_number": 11,
+              "duration_seconds": 252
+            },
+            {
+              "id": 547,
+              "title": "Under Quiet Skyline",
+              "track_number": 12,
+              "duration_seconds": 262
+            },
+            {
+              "id": 548,
+              "title": "Skyline in the Dark",
+              "track_number": 13,
+              "duration_seconds": 360
+            },
+            {
+              "id": 549,
+              "title": "Hold On to the Ghosts",
+              "track_number": 14,
+              "duration_seconds": 396
+            }
+          ]
+        },
+        {
+          "id": 56,
+          "title": "Glass Houses",
+          "release_year": 1998,
+          "songs": [
+            {
+              "id": 550,
+              "title": "Hollow Roads",
+              "track_number": 1,
+              "duration_seconds": 388
+            },
+            {
+              "id": 551,
+              "title": "No More Summer",
+              "track_number": 2,
+              "duration_seconds": 286
+            },
+            {
+              "id": 552,
+              "title": "The Rain Are Quiet",
+              "track_number": 3,
+              "duration_seconds": 257
+            },
+            {
+              "id": 553,
+              "title": "Burning Streets",
+              "track_number": 4,
+              "duration_seconds": 336
+            },
+            {
+              "id": 554,
+              "title": "Mirrors in the Dark",
+              "track_number": 5,
+              "duration_seconds": 219
+            },
+            {
+              "id": 555,
+              "title": "Chasing Fire",
+              "track_number": 6,
+              "duration_seconds": 248
+            },
+            {
+              "id": 556,
+              "title": "Under Lonely Letters",
+              "track_number": 7,
+              "duration_seconds": 180
+            },
+            {
+              "id": 557,
+              "title": "Hollow Dreams",
+              "track_number": 8,
+              "duration_seconds": 410
+            },
+            {
+              "id": 558,
+              "title": "Chasing Rain",
+              "track_number": 9,
+              "duration_seconds": 381
+            },
+            {
+              "id": 559,
+              "title": "Chasing Skyline",
+              "track_number": 10,
+              "duration_seconds": 136
+            }
+          ]
+        },
+        {
+          "id": 57,
+          "title": "Late Bloom",
+          "release_year": 2014,
+          "songs": [
+            {
+              "id": 560,
+              "title": "Falling Like Roads",
+              "track_number": 1,
+              "duration_seconds": 180
+            },
+            {
+              "id": 561,
+              "title": "Restless Streets",
+              "track_number": 2,
+              "duration_seconds": 190
+            },
+            {
+              "id": 562,
+              "title": "No More Streets",
+              "track_number": 3,
+              "duration_seconds": 353
+            },
+            {
+              "id": 563,
+              "title": "Bright Like Skyline",
+              "track_number": 4,
+              "duration_seconds": 257
+            },
+            {
+              "id": 564,
+              "title": "Hold On to the Roads",
+              "track_number": 5,
+              "duration_seconds": 140
+            },
+            {
+              "id": 565,
+              "title": "Bright Satellites",
+              "track_number": 6,
+              "duration_seconds": 228
+            },
+            {
+              "id": 566,
+              "title": "Under Lonely Dreams",
+              "track_number": 7,
+              "duration_seconds": 129
+            },
+            {
+              "id": 567,
+              "title": "The Streets Are Distant",
+              "track_number": 8,
+              "duration_seconds": 200
+            },
+            {
+              "id": 568,
+              "title": "Electric Summer",
+              "track_number": 9,
+              "duration_seconds": 363
+            },
+            {
+              "id": 569,
+              "title": "The Dreams Are Gentle",
+              "track_number": 10,
+              "duration_seconds": 258
+            },
+            {
+              "id": 570,
+              "title": "Midnight Letters",
+              "track_number": 11,
+              "duration_seconds": 400
+            }
+          ]
+        },
+        {
+          "id": 58,
+          "title": "Overgrown",
+          "release_year": 2009,
+          "songs": [
+            {
+              "id": 571,
+              "title": "Roads in the Dark",
+              "track_number": 1,
+              "duration_seconds": 388
+            },
+            {
+              "id": 572,
+              "title": "Under Fading Streets",
+              "track_number": 2,
+              "duration_seconds": 178
+            },
+            {
+              "id": 573,
+              "title": "Under Fading Letters",
+              "track_number": 3,
+              "duration_seconds": 208
+            },
+            {
+              "id": 574,
+              "title": "Burning Heart",
+              "track_number": 4,
+              "duration_seconds": 344
+            },
+            {
+              "id": 575,
+              "title": "Heart in the Dark",
+              "track_number": 5,
+              "duration_seconds": 117
+            },
+            {
+              "id": 576,
+              "title": "Hold On to the Letters",
+              "track_number": 6,
+              "duration_seconds": 400
+            },
+            {
+              "id": 577,
+              "title": "Chasing Satellites",
+              "track_number": 7,
+              "duration_seconds": 317
+            },
+            {
+              "id": 578,
+              "title": "No More Ghosts",
+              "track_number": 8,
+              "duration_seconds": 154
+            },
+            {
+              "id": 579,
+              "title": "No More Highway",
+              "track_number": 9,
+              "duration_seconds": 204
+            },
+            {
+              "id": 580,
+              "title": "The Ghosts Are Fading",
+              "track_number": 10,
+              "duration_seconds": 237
+            },
+            {
+              "id": 581,
+              "title": "Quiet Summer",
+              "track_number": 11,
+              "duration_seconds": 230
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Paper Parade",
+      "genre": "Alt Pop",
+      "albums": [
+        {
+          "id": 59,
+          "title": "Afterglow",
+          "release_year": 1998,
+          "songs": [
+            {
+              "id": 582,
+              "title": "Hold On to the Skyline",
+              "track_number": 1,
+              "duration_seconds": 141
+            },
+            {
+              "id": 583,
+              "title": "Fading Letters",
+              "track_number": 2,
+              "duration_seconds": 191
+            },
+            {
+              "id": 584,
+              "title": "No More Fire",
+              "track_number": 3,
+              "duration_seconds": 269
+            },
+            {
+              "id": 585,
+              "title": "Bright Streets",
+              "track_number": 4,
+              "duration_seconds": 261
+            },
+            {
+              "id": 586,
+              "title": "Chasing Mirrors",
+              "track_number": 5,
+              "duration_seconds": 188
+            },
+            {
+              "id": 587,
+              "title": "Lonely Like Satellites",
+              "track_number": 6,
+              "duration_seconds": 301
+            },
+            {
+              "id": 588,
+              "title": "Wandering Like Fire",
+              "track_number": 7,
+              "duration_seconds": 221
+            },
+            {
+              "id": 589,
+              "title": "Chasing Shadows",
+              "track_number": 8,
+              "duration_seconds": 415
+            },
+            {
+              "id": 590,
+              "title": "Restless Mirrors",
+              "track_number": 9,
+              "duration_seconds": 380
+            },
+            {
+              "id": 591,
+              "title": "Hold On to the Streets",
+              "track_number": 10,
+              "duration_seconds": 398
+            }
+          ]
+        },
+        {
+          "id": 60,
+          "title": "Wavelength",
+          "release_year": 2022,
+          "songs": [
+            {
+              "id": 592,
+              "title": "Under Broken Satellites",
+              "track_number": 1,
+              "duration_seconds": 384
+            },
+            {
+              "id": 593,
+              "title": "The Ghosts Are Golden",
+              "track_number": 2,
+              "duration_seconds": 376
+            },
+            {
+              "id": 594,
+              "title": "Falling Like Roads",
+              "track_number": 3,
+              "duration_seconds": 215
+            },
+            {
+              "id": 595,
+              "title": "Falling Like Streets",
+              "track_number": 4,
+              "duration_seconds": 371
+            },
+            {
+              "id": 596,
+              "title": "Wandering Like Rain",
+              "track_number": 5,
+              "duration_seconds": 342
+            },
+            {
+              "id": 597,
+              "title": "The Summer Are Restless",
+              "track_number": 6,
+              "duration_seconds": 343
+            },
+            {
+              "id": 598,
+              "title": "Restless Mirrors",
+              "track_number": 7,
+              "duration_seconds": 267
+            },
+            {
+              "id": 599,
+              "title": "Distant Letters",
+              "track_number": 8,
+              "duration_seconds": 111
+            },
+            {
+              "id": 600,
+              "title": "Chasing Highway",
+              "track_number": 9,
+              "duration_seconds": 133
+            },
+            {
+              "id": 601,
+              "title": "No More Dreams",
+              "track_number": 10,
+              "duration_seconds": 142
+            },
+            {
+              "id": 602,
+              "title": "Under Midnight Streets",
+              "track_number": 11,
+              "duration_seconds": 145
+            },
+            {
+              "id": 603,
+              "title": "Midnight Like Letters",
+              "track_number": 12,
+              "duration_seconds": 319
+            },
+            {
+              "id": 604,
+              "title": "The Heart Are Wandering",
+              "track_number": 13,
+              "duration_seconds": 325
+            },
+            {
+              "id": 605,
+              "title": "Hold On to the Summer",
+              "track_number": 14,
+              "duration_seconds": 339
+            }
+          ]
+        },
+        {
+          "id": 61,
+          "title": "Soft Static",
+          "release_year": 2014,
+          "songs": [
+            {
+              "id": 606,
+              "title": "Bright Roads",
+              "track_number": 1,
+              "duration_seconds": 386
+            },
+            {
+              "id": 607,
+              "title": "The Waves Are Bright",
+              "track_number": 2,
+              "duration_seconds": 288
+            },
+            {
+              "id": 608,
+              "title": "Golden Fire",
+              "track_number": 3,
+              "duration_seconds": 311
+            },
+            {
+              "id": 609,
+              "title": "Under Golden Dreams",
+              "track_number": 4,
+              "duration_seconds": 224
+            },
+            {
+              "id": 610,
+              "title": "Wandering Rain",
+              "track_number": 5,
+              "duration_seconds": 262
+            },
+            {
+              "id": 611,
+              "title": "Bright Like Dreams",
+              "track_number": 6,
+              "duration_seconds": 388
+            },
+            {
+              "id": 612,
+              "title": "No More Summer",
+              "track_number": 7,
+              "duration_seconds": 227
+            },
+            {
+              "id": 613,
+              "title": "Chasing Ghosts",
+              "track_number": 8,
+              "duration_seconds": 189
+            },
+            {
+              "id": 614,
+              "title": "Streets in the Dark",
+              "track_number": 9,
+              "duration_seconds": 167
+            },
+            {
+              "id": 615,
+              "title": "Wandering Roads",
+              "track_number": 10,
+              "duration_seconds": 324
+            },
+            {
+              "id": 616,
+              "title": "Broken Skyline",
+              "track_number": 11,
+              "duration_seconds": 144
+            },
+            {
+              "id": 617,
+              "title": "Hollow Rain",
+              "track_number": 12,
+              "duration_seconds": 338
+            }
+          ]
+        },
+        {
+          "id": 62,
+          "title": "Field Notes",
+          "release_year": 2003,
+          "songs": [
+            {
+              "id": 618,
+              "title": "No More Skyline",
+              "track_number": 1,
+              "duration_seconds": 386
+            },
+            {
+              "id": 619,
+              "title": "Chasing Waves",
+              "track_number": 2,
+              "duration_seconds": 138
+            },
+            {
+              "id": 620,
+              "title": "The Letters Are Restless",
+              "track_number": 3,
+              "duration_seconds": 229
+            },
+            {
+              "id": 621,
+              "title": "Hold On to the Satellites",
+              "track_number": 4,
+              "duration_seconds": 274
+            },
+            {
+              "id": 622,
+              "title": "Chasing Streets",
+              "track_number": 5,
+              "duration_seconds": 183
+            },
+            {
+              "id": 623,
+              "title": "Under Broken Summer",
+              "track_number": 6,
+              "duration_seconds": 263
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
